@@ -1,0 +1,5 @@
+Scenario,lambda,tau,N_Sensors,TP_Rate,FP_Rate,J_Score,Sensors_Per_Basin
+A: Maximum Coverage,0.1,0.02,18,65.8%,39.8%,0.618,~2
+B: Balanced,0.15,0.05,18,65.8%,39.8%,0.598,~2
+C: Precision-Focused,0.25,0.05,18,63.7%,28.3%,0.566,~2
+D: Resource-Constrained,0.15,0.1,17,64.8%,37.8%,0.591,~2
